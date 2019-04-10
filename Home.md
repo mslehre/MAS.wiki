@@ -1,2 +1,2 @@
-[Coding style](Coding-Conventions)
-[Commenting](Comments)
+[Coding style](Coding-Conventions) 
+[Commenting](Documentation-with-doxygen)
