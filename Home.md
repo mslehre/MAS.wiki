@@ -1,1 +1,1 @@
-Welcome to the MAS wiki!
+[Coding style](xxx)
