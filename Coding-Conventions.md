@@ -1,6 +1,6 @@
-1. Tabs are 4 characters.
-2. The (soft) limit on the length of lines is 120 characters.
-3. Placement of braces (as in the [linux kernel coding style](https://www.kernel.org/doc/html/v4.10/process/coding-style.html)):
+### 1. Tabs are 4 characters.
+### 2. The (soft) limit on the length of lines is 120 characters.
+### 3. Placement of braces (as in the [linux kernel coding style](https://www.kernel.org/doc/html/v4.10/process/coding-style.html)):
 ```
 if (x > 5) {
     decrease(x);
@@ -25,7 +25,7 @@ if (condition) {
     otherwise();
 }
 ```
-4. Spaces  
+### 4. Spaces  
 In a function definition:
 ```
 EdgeSet validActions(State s){
